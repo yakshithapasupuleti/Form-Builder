@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Builder</title>
+<link rel="stylesheet" href="Exp13.css">
+</head>
+<body>
+<h1>Form Builder</h1>
+<div class="container">
+
+  <div class="column">
+    <h2>Field Types</h2>
+    <button onclick="selectType('text')">Text</button>
+    <button onclick="selectType('email')">Email</button>
+    <button onclick="selectType('phone')">Phone</button>
+    <button onclick="selectType('radio')">Radio</button>
+    <button onclick="selectType('checkbox')">Checkbox</button>
+    <button onclick="selectType('textarea')">Textarea</button>
+  </div>
+
+  <div class="column">
+    <h2>Field Settings</h2>
+    <label>Label:</label>
+    <input type="text" id="labelInput" placeholder="Enter label">
+
+    <label>Options (radio/checkbox):</label>
+    <input type="text" id="optionInput" placeholder="Comma separated">
+
+    <button onclick="addField()">Add Field</button>
+    <button onclick="generateForm()">Build Final Form</button>
+  </div>
+
+  <div class="column">
+    <h2>Preview</h2>
+    <form id="previewForm"></form>
+  </div>
+
+</div>
+<h2>Generated Form</h2>
+<div id="finalForm"></div>
+<script src="Exp13.js"></script>
+</body>
+</html>
